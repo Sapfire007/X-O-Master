@@ -15,7 +15,7 @@ A classic Tic-Tac-Toe game where you can challenge an intelligent AI opponent! �
 ## 🚀 How to Play
 
 1.  **Download the Game:**
-    *   Go to the [Releases](https://github.com/your-username/your-repository/releases) page.
+    *   Go to the [Releases](https://github.com/Sapfire007/X-O-Master/releases) page.
     *   Download the `main.exe` file. 📂
 
 2.  **Run the Game:**
